@@ -337,3 +337,13 @@
     }
   });
 })();
+
+// Floating WhatsApp Button (shows on all 5 pages)
+  var waLink = document.createElement("a");
+  waLink.href = "https://wa.me/917666679004?text=Hi%20WeddingzStars%2C%20I%27d%20like%20to%20plan%20a%20wedding%20in%20Goa.";
+  waLink.target = "_blank";
+  waLink.rel = "noopener";
+  waLink.setAttribute("aria-label", "Chat with WeddingzStars on WhatsApp");
+  waLink.textContent = "WhatsApp Us";
+  waLink.style.cssText = "position:fixed;bottom:20px;right:20px;z-index:90;background:#1E8E4E;color:#FFFFFF;padding:12px 18px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,0.22);";
+  document.body.appendChild(waLink);
